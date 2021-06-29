@@ -23,7 +23,8 @@ sudo apt update
 sudo apt install python-dev python-pip python-wstool protobuf-compiler dh-autoreconf
 
 pip3 install 'protobuf>=3.0.0a3' scipy scikit-image ipython keras
-pip3 install tensorflow-gpu # If GPU is available, else tensorflow
+pip3 install tensorflow # For tensorflow 2 or without GPU
+pip3 install tensorflow-gpu # For tensorflow 1 if GPU is available
 ```
 
 ## Install voxblox++
